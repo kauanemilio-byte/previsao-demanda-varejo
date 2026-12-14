@@ -1,0 +1,2 @@
+semente,n_lojas,n_skus,n_dias,n_series,n_origens,taxa_dias_ruptura,fracao_demanda_perdida,n_suave,n_erratica,n_intermitente,n_irregular,n_insuficiente
+42,4,12,364,48,40,0.12866300366300365,0.1959807832936842,12,11,12,13,0
