@@ -138,7 +138,6 @@ Este repositório foi implementado por um agente de código no Cursor (modelo Gr
 
 Os números da seção Resultados são a saída de `python -m demanda.replay --seed 42` com as versões pinadas em `requirements.txt`. Não foram digitados à mão nem escolhidos para favorecer um método. A folga de estoque do gerador está em `demanda/criterios.py` desde o desenho do simulador.
 
-
 ## Referências
 
 Hyndman, R. J., & Athanasopoulos, G. (2021). *Forecasting: Principles and Practice* (3ª ed.). OTexts. https://otexts.com/fpp3/ — seções 5.2 (ingênuo e ingênuo sazonal), 5.8 (MASE) e 5.10 (origem rolante); capítulo 8 (suavização exponencial e ETS).
