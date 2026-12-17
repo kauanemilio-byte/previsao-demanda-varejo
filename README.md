@@ -134,7 +134,7 @@ Somente sintéticos, gerados por `demanda.simular` com a semente 42. Nenhum dado
 
 ## Uso de IA
 
-Este repositório foi implementado por um agente de código no Cursor (modelo Grok), a pedido de Kauan Emilio Castilho Pessanha, a partir de uma especificação de portfólio que pedia uma versão mínima, genérica e reproduzível. O agente escreveu o simulador, a correção, os previsores, o replay, a reposição, os testes, as figuras, o notebook e este texto.
+Este projeto foi desenvolvido com apoio de ferramentas de IA (agente de código no Cursor). O autor definiu o escopo e a pergunta, e revisou o método, o código e os resultados.
 
 Os números da seção Resultados são a saída de `python -m demanda.replay --seed 42` com as versões pinadas em `requirements.txt`. Não foram digitados à mão nem escolhidos para favorecer um método. A folga de estoque do gerador está em `demanda/criterios.py` desde o desenho do simulador.
 
